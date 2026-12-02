@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efrain Espinoza Valencia · CV</title>
+<meta name="description" content="Líder en Transformación Digital. Business Intelligence, IA aplicada, estrategia comercial y growth. Santa Cruz, Bolivia.">
+<meta property="og:title" content="Efrain Espinoza Valencia · Líder en Transformación Digital">
+<meta property="og:description" content="Business Intelligence · IA Aplicada · Estrategia Comercial · Growth. Retail, consumo masivo, fintech y productos digitales.">
+<style>
+:root{
+  --bg:#f4f1ea; --card:#ffffff; --ink:#1d262d; --mut:#5d6a73; --line:#e2ded3;
+  --acc:#0f6e6e; --acc2:#14908f; --soft:#e6f2f1; --side:#22303a; --warm:#f2a93b;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#10171c;--card:#19232a;--ink:#e8eef1;--mut:#9fb0bb;--line:#2a3943;--acc:#4fc3c0;--acc2:#6fd6d3;--soft:#18323a;--side:#0c1216}
+}
+:root[data-theme="dark"]{--bg:#10171c;--card:#19232a;--ink:#e8eef1;--mut:#9fb0bb;--line:#2a3943;--acc:#4fc3c0;--acc2:#6fd6d3;--soft:#18323a;--side:#0c1216}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 80px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#22303a 0%,#17606a 100%);color:#fff;border-radius:0 0 28px 28px;padding:28px 20px 0;margin:0}
+.hero-in{max-width:880px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:6px;align-items:end}
+.tag{display:inline-block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;background:rgba(255,255,255,.14);padding:5px 10px;border-radius:99px}
+h1{font-size:clamp(30px,8vw,48px);line-height:1.05;margin:12px 0 8px;letter-spacing:-.8px}
+.role{font-size:clamp(15px,3.8vw,18px);font-weight:600;color:#bfeeea;margin:0}
+.chips-h{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chips-h span{font-size:12.5px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:4px 10px;border-radius:99px}
+.meta{font-size:13.5px;color:#cfe3e6;margin:12px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.wa{background:#25d366;color:#06361b}
+.btn.mail{background:#fff;color:#17424a}
+.btn.li{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.figure-box{position:relative;justify-self:center;width:min(300px,78vw);margin-top:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bubble{position:absolute;left:50%;top:-4px;transform:translate(-50%,-100%);background:#fff;color:#17424a;font-size:14px;font-weight:600;padding:9px 14px;border-radius:14px;width:max-content;max-width:260px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:opacity .2s}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#fff}
+.hint{font-size:11.5px;text-align:center;color:#b6d3d8;margin:0 0 4px}
+@media(min-width:720px){
+  .hero{padding:40px 32px 0}
+  .hero-in{grid-template-columns:1.25fr .75fr;gap:24px}
+  .figure-box{margin-top:48px}
+  .bubble{top:-14px}
+}
+
+/* SECCIONES */
+section{margin-top:28px}
+h2{font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--acc);margin:0 0 12px;display:flex;gap:10px;align-items:center}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card p{margin:0}
+.lead{font-size:16.5px}
+
+/* LOGROS */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:640px){.kpis{grid-template-columns:repeat(3,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;padding:14px;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;font:inherit;color:inherit;width:100%}
+.kpi:hover,.kpi:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.08);outline:none}
+.kpi b{display:block;font-size:26px;color:var(--acc);letter-spacing:-.5px;line-height:1.1}
+.kpi span{display:block;font-size:13px;font-weight:600;margin-top:4px}
+.kpi small{display:block;font-size:12.5px;color:var(--mut);max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s,margin .3s}
+.kpi.open small{max-height:90px;opacity:1;margin-top:6px}
+.note{font-size:12px;color:var(--mut);margin-top:8px}
+
+/* EXPERIENCIA */
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.job button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.job button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.job .t{font-weight:700;font-size:15.5px}
+.job .c{grid-column:1;font-size:13.5px;color:var(--mut)}
+.job .d{grid-column:1;font-size:12.5px;color:var(--acc);font-weight:600}
+.job .chev{grid-row:1/4;grid-column:2;width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;transition:transform .25s}
+.job .chev::before{content:"";width:7px;height:7px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg) translate(-1px,-1px)}
+.job.open .chev{transform:rotate(180deg)}
+.job .body{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.job.open .body{max-height:600px}
+.job ul{margin:0;padding:0 16px 14px 34px;font-size:14.5px}
+.job li{margin:6px 0}
+.sub-h{font-size:12.5px;color:var(--mut);margin:16px 0 8px;font-weight:600;letter-spacing:.4px}
+
+/* HERRAMIENTAS */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tab{font:inherit;font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{background:var(--soft);color:var(--ink);font-size:13.5px;padding:7px 12px;border-radius:10px;font-weight:500}
+.tools span.hide{display:none}
+
+/* CUADRÍCULAS */
+.grid2{display:grid;gap:10px}
+@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.ed{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.ed b{display:block}.ed span{color:var(--mut);font-size:13px;display:block}
+.spec{display:flex;flex-wrap:wrap;gap:8px}
+.spec span{border:1px solid var(--line);background:var(--card);padding:7px 12px;border-radius:10px;font-size:13.5px}
+
+/* REFERIR */
+.share{background:linear-gradient(160deg,#22303a,#17606a);color:#fff;border-radius:20px;padding:22px}
+.share h2{color:#bfeeea}.share h2::after{background:rgba(255,255,255,.2)}
+.share p{margin:0 0 12px;font-size:15px}
+.msg{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:14px;font-size:14.5px;white-space:pre-line}
+.share .cta{margin:14px 0 0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,40px);background:#111;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:var(--mut);font-size:12.5px;margin-top:28px}
+.theme{position:fixed;right:12px;top:12px;z-index:5;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:17px;cursor:pointer;backdrop-filter:blur(6px)}
+.printbtn{font:inherit;color:var(--acc);background:none;border:0;cursor:pointer;text-decoration:underline}
+
+/* ANIMACIONES MUÑECO */
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-28deg)}75%{transform:rotate(14deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+#fig{animation:bob 3.2s ease-in-out infinite}
+#fig.hi #arm-r{animation:wave .55s 3}
+#fig.hi{animation:none}
+#arm-r{transform-box:view-box;transform-origin:226px 262px}
+@media (prefers-reduced-motion:reduce){.eye,#fig,#fig.hi #arm-r{animation:none}}
+
+/* IMPRESIÓN / PDF: todo desplegado */
+@media print{
+  :root{--bg:#fff}
+  body{background:#fff;font-size:11px}
+  .theme,.hint,.share .cta,.printbtn,.toast,.tabs{display:none!important}
+  .job .body,.job.open .body{max-height:none!important}
+  .job .chev{display:none}
+  .kpi small{max-height:none;opacity:1;margin-top:4px}
+  .tools span.hide{display:inline-block!important}
+  .hero{border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .job,.kpi,.ed,.card{break-inside:avoid}
+  .eye,#fig{animation:none}
+  .bubble{display:none}
+  .share{display:none}
+  .hero{padding:18px 22px 0;margin:0}
+  .hero-in{grid-template-columns:1.4fr .6fr;gap:10px}
+  .figure-box{width:150px;margin-top:0}
+  h1{font-size:30px;margin:8px 0 4px}
+  .cta{margin:10px 0 14px}.btn{padding:7px 12px;font-size:12px}
+  .wrap{max-width:none;padding:0}
+  section{margin-top:10px}
+  footer{margin-top:6px}
+  .kpis{grid-template-columns:repeat(3,1fr);gap:6px}
+  .kpi{padding:8px}.kpi b{font-size:18px}.kpi small{font-size:10px}
+  .job{margin-bottom:6px}
+  .job button{padding:8px 12px}.job .t{font-size:12.5px}.job .c,.job .d{font-size:10.5px}
+  .job ul{font-size:10.5px;padding:0 12px 8px 28px}.job li{margin:3px 0}
+  .card{padding:12px}.lead{font-size:12px}
+  .ed{padding:8px 10px;font-size:11px}.spec span{font-size:10.5px;padding:4px 8px}.tools span{font-size:10.5px;padding:4px 8px}
+  .grid2{grid-template-columns:1fr 1fr;gap:6px}
+  .hint{display:none}
+  .note{display:none}
+  .refs{grid-template-columns:repeat(3,1fr)!important}
+  .refs .ed{padding:4px 8px}.refs .ed a{font-size:10px!important}
+  .note{margin-top:4px}
+  .kpi small{display:none}
+  .job button{padding:6px 12px}
+  .sub-h{margin:8px 0 6px}
+}
+</style>
+</head>
+<body>
+<button class="theme" id="theme" aria-label="Cambiar tema claro u oscuro">◐</button>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <span class="tag">Santa Cruz, Bolivia</span>
+      <h1>Efrain Espinoza Valencia</h1>
+      <p class="role">Líder en Transformación Digital</p>
+      <div class="chips-h">
+        <span>Business Intelligence</span><span>IA Aplicada</span><span>Estrategia Comercial</span><span>Growth</span>
+      </div>
+      <p class="meta">Retail, consumo masivo, fintech y productos digitales · Inglés C2</p>
+      <div class="cta">
+        <a class="btn wa" href="https://wa.me/59170978759?text=Hola%20Efrain%2C%20vi%20tu%20CV%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-3.8-.9-3.2-1.3-5.2-4.6-5.4-4.8-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.600c.3-.3.600-.4.800-.4h.6c.2 0 .5 0 .7.600l.9 2.200c.1.200.1.400 0 .600l-.4.600-.4.500c-.1.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l1-1.200c.2-.3.400-.2.700-.1l2.100 1c.3.100.5.200.5.300.1.200.1.800-.1 1.500Z"/></svg>WhatsApp</a>
+        <a class="btn mail" href="mailto:efrain.espinoza.valencia@gmail.com?subject=Contacto%20desde%20tu%20CV"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.200L4.500 7v.2L12 12.800 19.500 7.200V7L12 12.200Z"/></svg>Correo</a>
+        <a class="btn li" href="https://www.linkedin.com/in/efrainespinozavalencia" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn li" href="https://github.com/Efesva" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <div class="figure-box" id="figbox" role="button" tabindex="0" aria-label="Toca al avatar para saludar">
+      <div class="bubble" id="bubble">Hola, soy Efrain</div>
+      <svg id="fig" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de Efrain: pelo oscuro ondulado, barba corta, polera negra, pantalón gris y zapatillas negras">
+        <ellipse cx="150" cy="408" rx="86" ry="9" fill="#000" opacity=".22"/>
+        <!-- piernas y zapatos -->
+        <rect x="112" y="334" width="30" height="58" rx="9" fill="#8b929a"/>
+        <rect x="158" y="334" width="30" height="58" rx="9" fill="#8b929a"/>
+        <path d="M104 390h42v12a4 4 0 0 1-4 4h-36a4 4 0 0 1-4-4Z" fill="#141414"/>
+        <path d="M154 390h42v12a4 4 0 0 1-4 4h-36a4 4 0 0 1-4-4Z" fill="#141414" transform="translate(4 0)"/>
+        <!-- brazo izquierdo -->
+        <path d="M86 268c-18 8-24 36-20 58" stroke="#141414" stroke-width="22" stroke-linecap="round" fill="none"/>
+        <circle cx="66" cy="332" r="11" fill="#d9a583"/>
+        <!-- torso -->
+        <path d="M90 258h120c10 0 16 6 16 16v66c0 8-6 14-14 14H88c-8 0-14-6-14-14v-66c0-10 6-16 16-16Z" fill="#161616"/>
+        <path d="M128 258q22 20 44 0" fill="#d9a583" stroke="#161616" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M100 318l16-16 16 16-16 16Z" fill="none" stroke="#7c7c7c" stroke-width="2.500" opacity=".8"/>
+        <!-- brazo derecho (saluda) -->
+        <g id="arm-r">
+          <path d="M214 266c20 4 32 -14 38 -38" stroke="#141414" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <circle cx="254" cy="220" r="11" fill="#d9a583"/>
+        </g>
+        <!-- cuello -->
+        <rect x="132" y="236" width="36" height="28" rx="10" fill="#c99573"/>
+        <!-- orejas -->
+        <ellipse cx="62" cy="152" rx="11" ry="17" fill="#d09a78"/>
+        <ellipse cx="238" cy="152" rx="11" ry="17" fill="#d09a78"/>
+        <!-- cabeza -->
+        <path d="M150 52c-52 0-86 34-86 82 0 40 8 62 28 82 16 16 36 22 58 22s42-6 58-22c20-20 28-42 28-82 0-48-34-82-86-82Z" fill="#e0ad8b"/>
+        <!-- barba -->
+        <path d="M70 148C70 206 104 242 150 242S230 206 230 148L214 150C214 176 204 186 186 190Q150 178 114 190C96 186 86 176 86 150Z" fill="#5a4236"/>
+        <ellipse cx="150" cy="208" rx="24" ry="10" fill="#e0ad8b"/>
+        <g id="mouth">
+          <g id="m-smile"><path d="M136 206q14 8 28 0q-14 -4 -28 0Z" fill="#b9756a"/></g>
+          <g id="m-big" display="none"><path d="M134 202h32q-2 14 -16 14t-16 -14Z" fill="#7a2f35"/><path d="M137 202h26v4h-26Z" fill="#fff"/></g>
+          <g id="m-smirk" display="none"><path d="M138 209q14 2 26 -6" fill="none" stroke="#b9756a" stroke-width="4" stroke-linecap="round"/></g>
+          <g id="m-o" display="none"><ellipse cx="150" cy="208" rx="5.500" ry="6.500" fill="#7a2f35"/></g>
+        </g>
+        <!-- nariz -->
+        <path d="M144 172q6 9 12 0" fill="none" stroke="#b8805f" stroke-width="3" stroke-linecap="round"/>
+        <!-- pelo -->
+        <path d="M62 142C52 96 76 56 118 46L182 44C226 50 246 84 238 142C232 122 226 108 214 100C188 108 150 102 118 86C108 102 92 114 76 120C70 126 66 134 62 142Z" fill="#2a1d17"/>
+        <circle cx="108" cy="52" r="17" fill="#2a1d17"/><circle cx="138" cy="42" r="19" fill="#2a1d17"/><circle cx="170" cy="44" r="18" fill="#2a1d17"/><circle cx="198" cy="56" r="15" fill="#2a1d17"/>
+        <!-- cejas -->
+        <path id="brows" d="M96 118q16-8 32 0M172 118q16-8 32 0" fill="none" stroke="#2a1d17" stroke-width="5" stroke-linecap="round"/>
+        <!-- ojos -->
+        <g id="eyes-n"><ellipse class="eye" cx="112" cy="140" rx="7.500" ry="9" fill="#1b1410"/>
+        <ellipse class="eye" cx="188" cy="140" rx="7.500" ry="9" fill="#1b1410"/>
+        <circle cx="114.500" cy="136.500" r="2.500" fill="#fff"/><circle cx="190.500" cy="136.500" r="2.500" fill="#fff"/></g>
+        <g id="eyes-h" display="none" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"><path d="M101 144q11-15 22 0"/><path d="M177 144q11-15 22 0"/></g>
+        <g id="eyes-w" display="none"><ellipse cx="112" cy="140" rx="7.500" ry="9" fill="#1b1410"/><circle cx="114.500" cy="136.500" r="2.500" fill="#fff"/><path d="M177 144q11-15 22 0" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/></g>
+        </svg>
+    </div>
+  </div>
+  <p class="hint" id="hint">Toca al avatar, tiene 5 mensajes</p>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>Perfil</h2>
+  <div class="card"><p class="lead">Convierto datos en estrategia comercial. He acompañado a equipos directivos en retail, consumo masivo y fintech a tomar mejores decisiones, más rápido. Tengo experiencia en billeteras digitales, automatización de procesos y adopción de IA en entornos de alto ritmo. Me enfoco en resultados concretos, no en proyectos que se quedan en presentaciones.</p></div>
+</section>
+
+<section>
+  <h2>Resultados destacados</h2>
+  <div class="kpis">
+    <button class="kpi"><b>50%</b><span>Eficiencia de góndola</span><small>Sistema de Planogramación (DWH, modelos dimensionales y dashboards ejecutivos) en Grupo Kuljis.</small></button>
+    <button class="kpi"><b>90%</b><span>Efectividad en Loyalty</span><small>Ecosistema de KPIs comerciales y de CRM sobre la base de clientes del programa Loyalty en Farmacorp.</small></button>
+    <button class="kpi"><b>4 países</b><span>Clientes fintech</span><small>En Sommos trabajé con bancos e instituciones financieras de Perú, Bolivia, México y Guatemala.</small></button>
+    <button class="kpi"><b>~100 mil</b><span>Usuarios proyectados</span><small>Estimación de usuarios para la app de Proof, con infraestructura escalada en AWS para operación internacional.</small></button>
+    <button class="kpi"><b>0 a DWH</b><span>Data Warehouses desde cero</span><small>Construí Data Warehouses integrando ERP, POS y CRM en Farmacorp y El Deber.</small></button>
+    <button class="kpi"><b>Nacional</b><span>SAP WMS en EMBOL</span><small>Implementé el módulo SAP WMS en todos los almacenes del país y capacité a los equipos.</small></button>
+  </div>
+  <p class="note">Toca cada recuadro para ver el detalle. Cifras de mi trayectoria, el dato de usuarios es una proyección.</p>
+</section>
+
+<section>
+  <h2>Experiencia</h2>
+  <div class="job open"><button aria-expanded="true"><span class="t">Product Owner y Technical Lead (rol CTO)</span><span class="c">Fundación FAUTAPO · Proof (HealthTech / SafetyTech)</span><span class="d">Ago 2026 – Presente</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Lidero la tecnología de la app de seguridad Proof: entregué el diagnóstico técnico y funcional, el roadmap y la fecha de lanzamiento (en aprobación del cliente).</li><li>Llevé la app a pruebas privadas en Google Play (Android); la versión iOS está en curso.</li><li>Escalé la infraestructura en AWS para operación internacional, con una proyección de unos 100 mil usuarios.</li><li>Coordino con las gerencias de ventas, proyectos y marketing de Proof.</li>
+      <li>Gestiono el flujo de seguridad de punta a punta: vinculación por QR, activación de emergencia, geolocalización y alertas a contactos de confianza.</li>
+      
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Business Growth Manager</span><span class="c">Sommos · PQ Latam Inc. (fintech)</span><span class="d">Sep 2025 – Jul 2026</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Fui Product Owner del dominio de datos: backlog, priorización de iniciativas y releases de dashboards e integraciones.</li>
+      <li>Diseñé el pipeline de datos comercial con trazabilidad completa, integrando CRM, herramientas de prospección y flujos automatizados.</li>
+      <li>Implementé tableros de KPIs y OKRs para la alta dirección, con reglas de calidad del dato y actualización automática.</li>
+      <li>Lideré un equipo técnico de UX/UI de 7 a 8 personas.</li>
+      <li>Llevé la plataforma white label de ahorro y crédito a bancos e instituciones financieras en Perú, Bolivia, México y Guatemala; en Guatemala cerramos un cliente con el apoyo de una fundación.</li><li>Generé leads en concursos y eventos de innovación, sobre todo en Chile y EE. UU.</li><li>Redefiní verticales e ICP y automaticé procesos comerciales (CRM, prospección) para ganar eficiencia en el embudo.</li>
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Consultor de Lanzamiento</span><span class="c">Belo · Billetera de cripto y stablecoins, Bolivia</span><span class="d">Ene 2026 – Jun 2026</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Asesoré la estrategia de salida al mercado del lanzamiento en Bolivia, con activaciones con influencers y métricas de performance por canal.</li>
+      <li>Contribuí al diseño del evento de lanzamiento, alineando el posicionamiento con indicadores de adopción.</li>
+      <li>Analicé el rendimiento de los canales digitales durante la campaña para optimizar en tiempo real.</li>
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Fundador y Director Estratégico</span><span class="c">Lohelo.com · Startup PropTech, Bolivia</span><span class="d">Abr 2024 – Jun 2025</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Desarrollé una plataforma inmobiliaria digital de marca blanca con publicación automatizada, gestión de leads y paneles analíticos por cliente.</li>
+      <li>Definí el modelo de datos, los KPIs de conversión y los dashboards comerciales que validaron el producto con clientes del sector.</li>
+      <li>La plataforma fue vendida a una agencia inmobiliaria.</li>
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Omnichannel y AI Solutions Manager</span><span class="c">Bridge4Digital · Santa Cruz</span><span class="d">Sep 2024 – Mar 2025</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Implementé soluciones de analítica avanzada e IA generativa para clientes B2B de retail y servicios.</li>
+      <li>Integré datos entre canales digitales y físicos para tener una única fuente de verdad.</li>
+      <li>Diseñé dashboards de KPIs multicanal para monitorear la operación en tiempo real.</li>
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Jefe de Business Intelligence</span><span class="c">Grupo Kuljis · Santa Cruz</span><span class="d">Sep 2022 – Feb 2024</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Lideré el Sistema de Planogramación (DWH, modelos dimensionales y dashboards ejecutivos), con 50% de mejora en eficiencia de espacio en góndola.</li>
+      <li>Definí los KPIs corporativos por unidad de negocio y el seguimiento de OKRs con la dirección comercial y de operaciones.</li>
+      <li>Implementé el gobierno de datos del área: calidad, trazabilidad y automatización con Scrum.</li>
+    </ul></div></div>
+
+  <div class="job"><button aria-expanded="false"><span class="t">Gestor de Business Intelligence</span><span class="c">Farmacorp S.A. · Santa Cruz</span><span class="d">Oct 2020 – May 2022</span><i class="chev"></i></button>
+    <div class="body"><ul>
+      <li>Construí el Data Warehouse comercial desde cero: modelado dimensional, integración de ERP, POS y CRM, y capa semántica para reportería ejecutiva.</li>
+      <li>Diseñé el ecosistema de KPIs comerciales y de CRM, con 90% de efectividad en la base del programa Loyalty.</li>
+      <li>Desarrollé modelos de comportamiento de compra para campañas de retención personalizadas.</li>
+    </ul></div></div>
+
+  <p class="sub-h">Experiencia anterior</p>
+  <div class="job"><button aria-expanded="false"><span class="t">Encargado de Business Intelligence</span><span class="c">El Deber · Santa Cruz</span><span class="d">Mar 2019 – Jul 2020</span><i class="chev"></i></button>
+    <div class="body"><ul><li>Implementé el Data Warehouse y el CRM desde cero, y lideré la migración del ERP cuidando la integridad y trazabilidad de los datos.</li></ul></div></div>
+  <div class="job"><button aria-expanded="false"><span class="t">Category Manager</span><span class="c">Delizia · La Paz</span><span class="d">Oct 2018 – Feb 2019</span><i class="chev"></i></button>
+    <div class="body"><ul><li>Gestioné categorías clave con analítica de mercado y lideré lanzamientos de productos y estrategias de salida al mercado.</li></ul></div></div>
+  <div class="job"><button aria-expanded="false"><span class="t">Coordinador WMS</span><span class="c">EMBOL S.A. · Santa Cruz</span><span class="d">Abr 2017 – Sep 2018</span><i class="chev"></i></button>
+    <div class="body"><ul><li>Implementé el módulo SAP WMS en todos los almacenes nacionales, con capacitación y gestión del cambio.</li></ul></div></div>
+  <div class="job"><button aria-expanded="false"><span class="t">Planning Analyst</span><span class="c">CBN, Cervecería Boliviana Nacional · La Paz</span><span class="d">Jul 2016 – Feb 2017</span><i class="chev"></i></button>
+    <div class="body"><ul><li>Apoyé la planificación estratégica de los Centros de Distribución Norte, optimizando logística y niveles de servicio.</li></ul></div></div>
+</section>
+
+<section>
+  <h2>Herramientas</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-f="all">Todas</button>
+    <button class="tab" role="tab" aria-selected="false" data-f="bi">BI y datos</button>
+    <button class="tab" role="tab" aria-selected="false" data-f="ia">IA y automatización</button>
+    <button class="tab" role="tab" aria-selected="false" data-f="gest">Gestión</button>
+    <button class="tab" role="tab" aria-selected="false" data-f="mkt">Marketing digital</button>
+  </div>
+  <div class="tools" id="tools">
+    <span data-c="bi">Power BI</span><span data-c="bi">SQL</span><span data-c="bi">Python</span><span data-c="bi">QlikView</span><span data-c="bi">Looker Studio</span><span data-c="bi">Power Query</span><span data-c="bi">Excel avanzado</span><span data-c="bi">Data Warehouse</span><span data-c="bi">Data Lake</span><span data-c="bi">Pipelines ETL</span><span data-c="bi">Integración CRM / ERP</span>
+    <span data-c="ia">Claude</span><span data-c="ia">ChatGPT</span><span data-c="ia">n8n</span><span data-c="ia">Make</span><span data-c="ia">Zapier</span><span data-c="ia">Machine Learning aplicado</span>
+    <span data-c="gest">HubSpot</span><span data-c="gest">Jira</span><span data-c="gest">Trello</span><span data-c="gest">Scrum</span><span data-c="gest">Kanban</span><span data-c="gest">OKRs</span>
+    <span data-c="mkt">Meta Ads</span><span data-c="mkt">Google Ads</span><span data-c="mkt">Google Analytics</span><span data-c="mkt">Waalaxy</span><span data-c="mkt">Manychat</span>
+  </div>
+</section>
+
+<section>
+  <h2>Áreas de especialización</h2>
+  <div class="spec"><span>Gobierno del dato</span><span>Arquitectura de datos</span><span>Business Intelligence y dashboards</span><span>Analítica avanzada y ML</span><span>Product Owner de datos</span><span>KPIs, OKRs y portafolio de proyectos</span><span>Liderazgo de equipos técnicos</span><span>Fintech y pagos digitales</span><span>Retail y consumo masivo</span></div>
+</section>
+
+<section>
+  <h2>Formación</h2>
+  <div class="grid2">
+    <div class="ed"><b>Diploma en Educación Superior</b><span>Universidad de Los Andes · 2025</span></div>
+    <div class="ed"><b>AI for Business</b><span>Lund University, Suecia · 2024</span></div>
+    <div class="ed"><b>Data Science y Big Data</b><span>Tecnológico de Monterrey, México · 2020</span></div>
+    <div class="ed"><b>Marketing Management</b><span>Universidad de Chile · 2019</span></div>
+    <div class="ed"><b>Máster en Supply Chain y Logistics Management</b><span>Universitat Politècnica de Catalunya, España · 2016</span></div>
+    <div class="ed"><b>Licenciatura en Administración de Empresas</b><span>Universidad Católica San Pablo, Bolivia · 2013</span></div>
+  </div>
+  <p class="sub-h">Certificaciones</p>
+  <div class="spec"><span>Fundamentos de Gobernanza de Datos · DataCamp · 2026</span><span>Claude 101 · Anthropic Academy · 2026</span><span>Lead Management con HubSpot · 2025</span><span>EF SET Inglés C2 (80/100) · 2025</span><span>Scrum Fundamentals · VMEdu · 2024</span><span>SAP Specialist · Excelium · 2016</span><span>SQL · Udemy · 2024</span><span>ChatGPT Prompt Engineering · DeepLearning.AI · 2024</span><span>Power BI y Power Pivot · CEGOS · 2015</span></div>
+</section>
+
+<section>
+  <h2>Referencias</h2>
+  <div class="grid2 refs">
+    <div class="ed"><b>Diego Rojas</b><span>Sommos</span><a href="tel:+17869529908" style="color:var(--acc);font-size:13px;text-decoration:none">+1 786 952 9908</a></div>
+    <div class="ed"><b>Yerko Vargas</b><span>Bridge4Digital</span><a href="tel:+59169900330" style="color:var(--acc);font-size:13px;text-decoration:none">+591 69900330</a></div>
+    <div class="ed"><b>Herman Stelzer</b><span>Grupo Kuljis</span><a href="tel:+59177383500" style="color:var(--acc);font-size:13px;text-decoration:none">+591 77383500</a></div>
+    <div class="ed"><b>Gabriel Crespo</b><span>Farmacorp</span><a href="tel:+59178408796" style="color:var(--acc);font-size:13px;text-decoration:none">+591 78408796</a></div>
+    <div class="ed"><b>Diana Hurtado</b><span>El Deber</span><a href="tel:+59172145505" style="color:var(--acc);font-size:13px;text-decoration:none">+591 72145505</a></div>
+    <div class="ed"><b>Horacio Vera Loza</b><span>Delizia</span><a href="tel:+59176760406" style="color:var(--acc);font-size:13px;text-decoration:none">+591 76760406</a></div>
+    <div class="ed"><b>Jorge Vega</b><span>EMBOL S.A.</span><a href="tel:+59167894572" style="color:var(--acc);font-size:13px;text-decoration:none">+591 67894572</a></div>
+    <div class="ed"><b>Macarena Barrera</b><span>Embonor S.A.</span><a href="tel:+56982765628" style="color:var(--acc);font-size:13px;text-decoration:none">+56 9 8276 5628</a></div>
+    <div class="ed"><b>Marcelo Balsells</b><span>CBN S.A.</span><a href="tel:+5917200467" style="color:var(--acc);font-size:13px;text-decoration:none">+591 7200467</a></div>
+  </div>
+  <p class="note" style="display:block!important">Referencias laborales de las empresas donde trabajé. Puedes contactarlas directamente.</p>
+</section>
+
+<section class="share">
+  <div class="cta" style="margin:0;justify-content:center">
+    <button class="btn mail" id="shareBtn">Compartir este CV</button>
+    <a class="btn li" href="EFRAIN-ESPINOZA-VALENCIA-CV.pdf" target="_blank" rel="noopener">Guardar como PDF</a>
+  </div>
+
+</section>
+
+<footer>Efrain Espinoza Valencia · Santa Cruz, Bolivia · +591 70978759 · efrain.espinoza.valencia@gmail.com · github.com/Efesva</footer>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(function(){e.classList.remove('on')},1800)}
+
+  // Acordeón de experiencia
+  $$('.job button').forEach(function(b){b.addEventListener('click',function(){
+    var j=b.parentNode, o=j.classList.toggle('open'); b.setAttribute('aria-expanded',o);
+  })});
+  // Resultados
+  $$('.kpi').forEach(function(k){k.addEventListener('click',function(){k.classList.toggle('open')})});
+  // Herramientas
+  $$('.tab').forEach(function(t){t.addEventListener('click',function(){
+    $$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});
+    var f=t.dataset.f; $$('#tools span').forEach(function(s){s.classList.toggle('hide',f!=='all'&&s.dataset.c!==f)});
+  })});
+  // Muñequito
+  var phrases=[
+    ['Hola, bienvenido. Soy Efrain','h','smile'],
+    ['Este es mi CV, te cuento rápido lo que hago','n','smirk'],
+    ['Trabajo en mejora continua y desarrollo digital','n','smile'],
+    ['Cualquier cosa me escribes por WhatsApp','w','big'],
+    ['Gracias por pasar por acá','h','big']];
+  var i=-1, fig=$('#fig'), bub=$('#bubble'), box=$('#figbox'), tmr;
+  function face(e,m,up){
+    ['n','h','w'].forEach(function(k){$('#eyes-'+k).setAttribute('display',k===e?'':'none')});
+    ['smile','big','smirk','o'].forEach(function(k){$('#m-'+k).setAttribute('display',k===m?'':'none')});
+    $('#brows').setAttribute('transform',up?'translate(0 -5)':'');
+  }
+  function hi(){
+    i=(i+1)%phrases.length; var f=phrases[i]; bub.textContent=f[0]; $('#hint').textContent='Toca al avatar ('+(i+1)+' de '+phrases.length+')';
+    face(f[1],f[2],f[2]==='smirk');
+    clearTimeout(tmr); tmr=setTimeout(function(){face('n','smile',false)},3500);
+    fig.classList.remove('hi'); void fig.getBoundingClientRect(); fig.classList.add('hi');
+    setTimeout(function(){fig.classList.remove('hi')},1800);
+  }
+  box.addEventListener('click',hi);
+  box.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();hi()}});
+  setTimeout(function(){i=-1;hi()},900);
+  // Tema
+  var th=$('#theme'), root=document.documentElement;
+  th.addEventListener('click',function(){
+    var dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme=dark?'light':'dark';
+  });
+  // Copiar y compartir
+  function msgText(){return $('#msg').textContent+' '+location.href}
+  $('#shareBtn').addEventListener('click',function(){
+    var d={title:'CV de Efrain Espinoza Valencia',text:'Perfil de Efrain Espinoza Valencia, líder en transformación digital.'};
+    if(location.protocol.indexOf('http')===0)d.url=location.href;
+    if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){toast('Link copiado')})}
+  });
+})();
+</script>
+</body>
+</html>
