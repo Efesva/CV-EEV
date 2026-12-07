@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efrain Espinoza Valencia · Automation &amp; Applied AI</title>
+<meta name="description" content="Remote freelance profile: automation, applied AI and data. n8n, Python, SQL, Power BI. English C2. Santa Cruz, Bolivia.">
+<meta property="og:title" content="Efrain Espinoza Valencia · Automation & Applied AI">
+<meta property="og:description" content="Remote freelance profile: automation, applied AI and data pipelines for commercial and product teams.">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#0b0b12;--card:#13131d;--card2:#181826;--ink:#ecebf5;--mut:#9a98b0;--line:#25243a;--a:#8b6cff;--b:#3da5ff;--c:#ff5fa2;--ok:#37d6a0}
+:root[data-theme="light"]{--bg:#f6f5fb;--card:#fff;--card2:#f0eefa;--ink:#17162a;--mut:#5f5d78;--line:#e2dff0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(600px 400px at 85% -5%,rgba(139,108,255,.22),transparent 70%),radial-gradient(500px 360px at 0% 10%,rgba(61,165,255,.14),transparent 70%)}
+.wrap{position:relative;max-width:1000px;margin:0 auto;padding:0 16px 70px}
+a{color:inherit}
+/* top bar */
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:700;letter-spacing:-.3px}
+.logo i{font-style:normal;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tools{display:flex;gap:8px}
+.pill{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 13px;cursor:pointer;text-decoration:none}
+.pill:hover{border-color:var(--a)}
+/* hero */
+.hero{display:grid;gap:22px;padding:22px 0 8px}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ok);border:1px solid rgba(55,214,160,.35);background:rgba(55,214,160,.08);padding:5px 11px;border-radius:99px}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(55,214,160,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(55,214,160,0)}100%{box-shadow:0 0 0 0 rgba(55,214,160,0)}}
+h1{font-size:clamp(34px,8vw,56px);line-height:1.02;letter-spacing:-1.5px;margin:14px 0 8px}
+h1 .g{background:linear-gradient(90deg,var(--a),var(--b) 50%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(16px,3.6vw,19px);color:var(--mut);margin:0 0 6px;max-width:34em}
+.who{font-size:14px;color:var(--mut);margin:0 0 16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;padding:12px 18px;border-radius:12px;border:1px solid var(--line);color:var(--ink);background:var(--card);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.main{border:0;color:#fff;background:linear-gradient(90deg,var(--a),var(--b))}
+/* flow */
+.flow{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;position:relative;overflow:hidden}
+.flow h3{margin:0 0 2px;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:var(--mut)}
+.flow .hint{font-size:12px;color:var(--mut);margin:0 0 12px}
+.nodes{display:flex;flex-direction:column;gap:0}
+.node{display:flex;align-items:center;gap:12px;text-align:left;font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;position:relative;transition:border-color .2s,transform .2s}
+.node:hover,.node.on{border-color:var(--a);transform:translateX(3px)}
+.node .ic{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}
+.node:nth-child(4) .ic{background:linear-gradient(135deg,var(--b),var(--c))}
+.node:nth-child(5) .ic{background:linear-gradient(135deg,var(--c),var(--a))}
+.node b{display:block;font-size:14px}
+.node small{display:block;font-size:12.5px;color:var(--mut);max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s}
+.node.on small{max-height:80px;opacity:1}
+.link{width:2px;height:12px;margin-left:27px;background:var(--line);position:relative;overflow:hidden}
+.link::after{content:"";position:absolute;left:0;top:-10px;width:2px;height:10px;background:linear-gradient(var(--a),var(--c));animation:run 1.6s linear infinite}
+@keyframes run{to{top:12px}}
+/* sections */
+section{margin-top:34px}
+h2{font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--mut);margin:0 0 12px;display:flex;gap:10px;align-items:center}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;gap:10px}
+.stats{grid-template-columns:repeat(2,1fr)}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(139,108,255,.16),transparent 70%)}
+.card:hover::before{opacity:1}
+.stat b{display:block;font-size:30px;letter-spacing:-1px;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:13px;color:var(--mut)}
+.two{grid-template-columns:1fr}
+@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
+.card h3{margin:0 0 8px;font-size:16px}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0;font-size:14.5px}
+.fit li::marker{color:var(--ok)}
+.nofit li::marker{color:var(--c)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tab{font:inherit;font-size:13px;font-weight:600;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:99px;padding:6px 13px;cursor:pointer}
+.tab.on{color:#fff;background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent}
+.job .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.job h3{margin:0}
+.job .co{font-size:13px;color:var(--mut)}
+.job .dt{font-size:12.5px;color:var(--mut);white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags span,.chips span{font-size:12px;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font-size:13px;padding:5px 12px}
+.repo{text-decoration:none;display:block}
+.repo h3{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--b)}
+.repo p{margin:0;font-size:13.5px;color:var(--mut)}
+.note{font-size:12.5px;color:var(--mut);margin:8px 0 0}
+.edu li{font-size:13.5px}
+footer{margin-top:40px;text-align:center}
+footer h2{justify-content:center}
+.fine{font-size:12.5px;color:var(--mut);margin-top:16px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="bar">
+  <div class="logo">Efrain<i>.</i>EV</div>
+  <div class="tools">
+    <button class="pill" id="lang" type="button" aria-label="Language">ES</button>
+    <button class="pill" id="theme" type="button" aria-label="Theme">Light</button>
+  </div>
+</div>
+
+<header class="hero">
+  <div>
+    <span class="live" data-es="Disponible · freelance remoto">Available · remote freelance</span>
+    <h1>Efrain<br><span class="g">Espinoza Valencia</span></h1>
+    <p class="sub" data-es="Automatización, IA aplicada y datos para equipos comerciales y de producto. Pipelines, flujos automatizados y herramientas con IA, con foco en que funcionen en el día a día.">Automation, applied AI and data for commercial and product teams. Pipelines, automated workflows and AI-powered tools, built to work day to day.</p>
+    <p class="who" data-es="Santa Cruz, Bolivia (UTC−4) · Inglés C2 · Trabajo remoto con equipos de EE. UU.">Santa Cruz, Bolivia (UTC−4) · English C2 · Remote, overlapping US hours</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:efrain.espinoza.valencia@gmail.com?subject=Efrain%20Espinoza%20Valencia%20-%20Hire4You" data-es="Escribirme por correo">Email me</a>
+      <a class="btn" href="https://wa.me/59170978759" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://www.linkedin.com/in/efrainespinozavalencia" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Efesva" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+
+  <aside class="flow" aria-label="Automation pipeline">
+    <h3 data-es="Cómo trabajo">How I build</h3>
+    <p class="hint" data-es="Toca cada paso" >Tap each step</p>
+    <div class="nodes" id="nodes">
+      <button class="node on" type="button"><span class="ic">1</span><span><b data-es="Capturar">Capture</b><small data-es="Formularios, CRM y herramientas de prospección entran a un solo flujo, sin pasos manuales.">Forms, CRM and prospecting tools feed a single flow, no manual hand-offs.</small></span></button>
+      <div class="link"></div>
+      <button class="node" type="button"><span class="ic">2</span><span><b data-es="Automatizar">Automate</b><small data-es="n8n y Make orquestan el proceso. Reglas claras, trazabilidad completa.">n8n and Make orchestrate the process. Clear rules, full traceability.</small></span></button>
+      <div class="link"></div>
+      <button class="node" type="button"><span class="ic">3</span><span><b data-es="Aplicar IA">Apply AI</b><small data-es="Claude y ChatGPT para analizar, clasificar y redactar, con reglas explicables donde importa.">Claude and ChatGPT to analyze, classify and draft, with explainable rules where it matters.</small></span></button>
+      <div class="link"></div>
+      <button class="node" type="button"><span class="ic">4</span><span><b data-es="Medir">Measure</b><small data-es="SQL y Power BI: KPIs y OKRs para la dirección, con calidad del dato definida.">SQL and Power BI: KPIs and OKRs for leadership, with defined data quality.</small></span></button>
+    </div>
+  </aside>
+</header>
+
+<section>
+  <div class="grid stats">
+    <div class="card stat"><b>50%</b><span data-es="mejora en eficiencia de espacio en góndola (Grupo Kuljis)">improvement in shelf-space efficiency (Grupo Kuljis)</span></div>
+    <div class="card stat"><b>90%</b><span data-es="efectividad en la base del programa Loyalty (Farmacorp)">effectiveness on the Loyalty program base (Farmacorp)</span></div>
+    <div class="card stat"><b>4</b><span data-es="países con clientes en la fintech donde fui Product Owner">countries with clients at the fintech where I was Product Owner</span></div>
+    <div class="card stat"><b>C2</b><span data-es="inglés (EF SET 80/100, agosto 2025)">English (EF SET 80/100, Aug 2025)</span></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-es="Dónde encajo">Where I fit</h2>
+  <div class="grid two">
+    <div class="card fit">
+      <h3 data-es="Mejor encaje">Best fit</h3>
+      <ul>
+        <li data-es="Automatización de procesos con n8n y Make">Process automation with n8n and Make</li>
+        <li data-es="Integración de IA (LLMs) en flujos de trabajo">AI (LLM) integration into workflows</li>
+        <li data-es="Pipelines de datos, SQL, Data Warehouse y BI">Data pipelines, SQL, data warehouse and BI</li>
+        <li data-es="Product Owner o analista técnico en equipos Scrum">Product Owner or technical analyst on Scrum teams</li>
+      </ul>
+    </div>
+    <div class="card nofit">
+      <h3 data-es="No es mi stack">Not my stack</h3>
+      <ul>
+        <li data-es="No soy desarrollador de Angular, .NET ni React">I am not an Angular, .NET or React developer</li>
+        <li data-es="Mi código es Python y SQL, orientado a automatización y datos">My code is Python and SQL, aimed at automation and data</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 data-es="Experiencia">Experience</h2>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-f="all" type="button" data-es="Todo">All</button>
+    <button class="tab" data-f="auto" type="button" data-es="Automatización e IA">Automation &amp; AI</button>
+    <button class="tab" data-f="data" type="button" data-es="Datos y BI">Data &amp; BI</button>
+    <button class="tab" data-f="prod" type="button" data-es="Producto">Product</button>
+  </div>
+  <div class="grid" id="jobs">
+
+    <article class="card job" data-t="auto prod">
+      <div class="top"><div><h3 data-es="Business Growth Manager y Product Owner de datos">Business Growth Manager &amp; Data Product Owner</h3><div class="co">Sommos (PQ Latam) · Fintech</div></div><div class="dt">Sep 2025 – Jul 2026</div></div>
+      <ul>
+        <li data-es="Diseñé el pipeline de datos comercial con trazabilidad completa: CRM, herramientas de prospección y flujos automatizados.">Designed the commercial data pipeline with full traceability: CRM, prospecting tools and automated flows.</li>
+        <li data-es="Automaticé el pipeline con n8n. Definí backlog y prioridades como Product Owner del dominio de datos.">Automated the pipeline with n8n. Owned the backlog and priorities as Product Owner of the data domain.</li>
+        <li data-es="Tableros de KPIs y OKRs para la alta dirección con reglas de calidad del dato.">KPI and OKR dashboards for senior leadership with data-quality rules.</li>
+        <li data-es="Lideré un equipo de UX/UI de 7 a 8 personas.">Led a UX/UI team of 7 to 8 people.</li>
+      </ul>
+      <div class="tags"><span>n8n</span><span>CRM</span><span>Power BI</span><span>Scrum</span></div>
+    </article>
+
+    <article class="card job" data-t="auto prod">
+      <div class="top"><div><h3 data-es="Product Owner y consultor técnico">Product Owner &amp; Technical Consultant</h3><div class="co" data-es="App móvil de seguridad (HealthTech), proyecto confidencial">Mobile safety app (HealthTech), confidential</div></div><div class="dt">Aug 2026 – <span data-es="Presente">Present</span></div></div>
+      <ul>
+        <li data-es="Diagnóstico técnico-funcional: arquitectura, APIs, backend e infraestructura.">Technical and functional diagnosis: architecture, APIs, backend and infrastructure.</li>
+        <li data-es="Roadmap del flujo de seguridad de punta a punta y automatización vía WhatsApp.">Roadmap for the end-to-end safety flow and WhatsApp automation.</li>
+        <li data-es="Infraestructura en AWS para operación internacional.">AWS infrastructure for international operation.</li>
+      </ul>
+      <div class="tags"><span>AWS</span><span>Docker</span><span>APIs</span><span>WhatsApp</span></div>
+    </article>
+
+    <article class="card job" data-t="auto data">
+      <div class="top"><div><h3 data-es="Omnichannel y AI Solutions Manager">Omnichannel &amp; AI Solutions Manager</h3><div class="co">Bridge4Digital</div></div><div class="dt">Sep 2024 – Mar 2025</div></div>
+      <ul>
+        <li data-es="Soluciones de analítica avanzada e IA generativa para clientes B2B de retail y servicios.">Advanced analytics and generative AI solutions for B2B clients in retail and services.</li>
+        <li data-es="Integración de datos entre canales digitales y físicos en una única fuente de verdad.">Data integration across digital and physical channels into a single source of truth.</li>
+      </ul>
+      <div class="tags"><span>Generative AI</span><span>Dashboards</span></div>
+    </article>
+
+    <article class="card job" data-t="auto prod">
+      <div class="top"><div><h3 data-es="Fundador, Lohelo.com">Founder, Lohelo.com</h3><div class="co" data-es="Startup PropTech · vendida a una agencia inmobiliaria">PropTech startup · sold to a real-estate agency</div></div><div class="dt">Apr 2024 – Jun 2025</div></div>
+      <ul>
+        <li data-es="Plataforma inmobiliaria de marca blanca con publicación automatizada, gestión de leads y paneles analíticos por cliente.">White-label real-estate platform with automated publishing, lead management and per-client analytics dashboards.</li>
+        <li data-es="Definí el modelo de datos, los KPIs de conversión y los dashboards comerciales.">Defined the data model, conversion KPIs and sales dashboards.</li>
+      </ul>
+      <div class="tags"><span data-es="Marca blanca">White label</span><span>Automation</span><span>KPIs</span></div>
+    </article>
+
+    <article class="card job" data-t="data">
+      <div class="top"><div><h3 data-es="Jefe de Business Intelligence">Head of Business Intelligence</h3><div class="co">Grupo Kuljis</div></div><div class="dt">Sep 2022 – Feb 2024</div></div>
+      <ul>
+        <li data-es="Sistema de planogramación: DWH, modelos dimensionales y dashboards ejecutivos. 50% de mejora en eficiencia de espacio en góndola.">Planogram system: data warehouse, dimensional models and executive dashboards. 50% improvement in shelf-space efficiency.</li>
+        <li data-es="Gobierno del dato: calidad, trazabilidad y automatización con Scrum.">Data governance: quality, traceability and automation with Scrum.</li>
+      </ul>
+      <div class="tags"><span>SQL</span><span>DWH</span><span>Power BI</span></div>
+    </article>
+
+    <article class="card job" data-t="data">
+      <div class="top"><div><h3 data-es="Gestor de Business Intelligence">Business Intelligence Manager</h3><div class="co">Farmacorp</div></div><div class="dt">Oct 2020 – May 2022</div></div>
+      <ul>
+        <li data-es="Data Warehouse comercial desde cero, integrando ERP, POS y CRM.">Built the commercial data warehouse from scratch, integrating ERP, POS and CRM.</li>
+        <li data-es="KPIs comerciales y de CRM: 90% de efectividad en la base del programa Loyalty.">Commercial and CRM KPIs: 90% effectiveness on the Loyalty program base.</li>
+        <li data-es="Modelos de comportamiento de compra para campañas de retención.">Purchase-behavior models for retention campaigns.</li>
+      </ul>
+      <div class="tags"><span>SQL</span><span>ETL</span><span>CRM</span></div>
+    </article>
+
+    <article class="card job" data-t="data">
+      <div class="top"><div><h3 data-es="Encargado de Business Intelligence">Business Intelligence Lead</h3><div class="co">El Deber</div></div><div class="dt">Mar 2019 – Jul 2020</div></div>
+      <ul>
+        <li data-es="Implementé el Data Warehouse y el CRM desde cero, y lideré la migración del ERP.">Implemented the data warehouse and CRM from scratch and led the ERP migration.</li>
+      </ul>
+    </article>
+
+  </div>
+  <p class="note" data-es="Antes: Delizia (Category Manager), EMBOL (Coordinador WMS) y CBN (Planning Analyst), 2016 a 2019.">Earlier: Delizia (Category Manager), EMBOL (WMS Coordinator) and CBN (Planning Analyst), 2016 to 2019.</p>
+</section>
+
+<section>
+  <h2 data-es="Proyectos en GitHub">GitHub projects</h2>
+  <div class="grid two">
+    <a class="card repo" href="https://github.com/Efesva/ai-sales-agent" target="_blank" rel="noopener">
+      <h3>ai-sales-agent</h3>
+      <p data-es="Agente comercial con IA: API en FastAPI, recuperación TF-IDF, cliente de Claude, workflow de n8n, Docker y 9 pruebas con pytest.">AI sales agent: FastAPI API, TF-IDF retrieval, Claude client, n8n workflow, Docker and 9 pytest tests.</p>
+    </a>
+    <a class="card repo" href="https://github.com/Efesva/retail_sales_dwh" target="_blank" rel="noopener">
+      <h3>retail_sales_dwh</h3>
+      <p data-es="Data Warehouse dimensional para retail en SQL.">Dimensional retail data warehouse in SQL.</p>
+    </a>
+    <a class="card repo" href="https://github.com/Efesva/digital-campaign-analytics" target="_blank" rel="noopener">
+      <h3>digital-campaign-analytics</h3>
+      <p data-es="Analítica de campañas: CTR, CPA, ROAS y test A/B de creativos.">Campaign analytics: CTR, CPA, ROAS and creative A/B testing.</p>
+    </a>
+  </div>
+  <p class="note" data-es="Son proyectos demostrativos con datos sintéticos.">These are demo projects with synthetic data.</p>
+</section>
+
+<section>
+  <h2 data-es="Herramientas">Tools</h2>
+  <div class="chips">
+    <span>Python</span><span>SQL</span><span>n8n</span><span>Make</span><span>Claude</span><span>ChatGPT</span><span>Power BI</span><span>AWS</span><span>Docker</span><span>Git</span><span>Scrum</span><span>HubSpot</span><span>Jira</span><span>Trello</span><span>Asana</span><span>Miro</span>
+  </div>
+</section>
+
+<section>
+  <h2 data-es="Formación">Education &amp; certifications</h2>
+  <div class="card edu"><ul>
+    <li data-es="AI for Business, Lund University (2024)">AI for Business, Lund University (2024)</li>
+    <li data-es="Data Science y Big Data, Tecnológico de Monterrey (2020)">Data Science &amp; Big Data, Tecnológico de Monterrey (2020)</li>
+    <li data-es="Máster en Supply Chain y Logística, Universitat Politècnica de Catalunya (2016)">MSc Supply Chain &amp; Logistics, Universitat Politècnica de Catalunya (2016)</li>
+    <li data-es="Claude 101, Anthropic Academy (2026) · ChatGPT Prompt Engineering, DeepLearning.AI (2024) · Intro a IA con Python (2025)">Claude 101, Anthropic Academy (2026) · ChatGPT Prompt Engineering, DeepLearning.AI (2024) · Intro to AI with Python (2025)</li>
+    <li data-es="Scrum Fundamentals, VMEdu (2024) · SQL, Udemy (2024) · HubSpot Lead Management (2025)">Scrum Fundamentals, VMEdu (2024) · SQL, Udemy (2024) · HubSpot Lead Management (2025)</li>
+  </ul></div>
+</section>
+
+<footer>
+  <h2 data-es="Hablemos">Let's talk</h2>
+  <div class="cta" style="justify-content:center">
+    <a class="btn main" href="mailto:efrain.espinoza.valencia@gmail.com?subject=Efrain%20Espinoza%20Valencia%20-%20Hire4You" data-es="Escribirme por correo">Email me</a>
+    <a class="btn" href="https://wa.me/59170978759" target="_blank" rel="noopener">WhatsApp +591 70978759</a>
+  </div>
+  <p class="fine">efrain.espinoza.valencia@gmail.com</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  // language
+  var els=[].slice.call(document.querySelectorAll('[data-es]'));
+  els.forEach(function(e){e.setAttribute('data-en',e.innerHTML)});
+  var lang='en',btn=document.getElementById('lang');
+  btn.onclick=function(){
+    lang=lang==='en'?'es':'en';
+    els.forEach(function(e){e.innerHTML=e.getAttribute(lang==='es'?'data-es':'data-en')});
+    root.lang=lang;btn.textContent=lang==='en'?'ES':'EN';
+  };
+  // theme
+  var tb=document.getElementById('theme');
+  tb.onclick=function(){
+    var l=root.getAttribute('data-theme')==='light';
+    root.setAttribute('data-theme',l?'dark':'light');tb.textContent=l?'Light':'Dark';
+  };
+  // flow nodes
+  var nodes=[].slice.call(document.querySelectorAll('.node'));
+  nodes.forEach(function(n){n.onclick=function(){nodes.forEach(function(x){x.classList.remove('on')});n.classList.add('on')}});
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('.tab')),jobs=[].slice.call(document.querySelectorAll('.job'));
+  tabs.forEach(function(t){t.onclick=function(){
+    tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+    var f=t.getAttribute('data-f');
+    jobs.forEach(function(j){j.hidden=!(f==='all'||j.getAttribute('data-t').indexOf(f)>-1)});
+  }});
+  // spotlight
+  [].slice.call(document.querySelectorAll('.card')).forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  });
+})();
+</script>
+</body>
+</html>
