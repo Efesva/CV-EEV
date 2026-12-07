@@ -54,6 +54,18 @@ h1 .g{background:linear-gradient(90deg,var(--a),var(--b) 50%,var(--c));-webkit-b
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-28deg)}75%{transform:rotate(14deg)}}
+
+.skills{grid-template-columns:1fr;align-items:start}
+@media(min-width:700px){.skills{grid-template-columns:1fr 1fr}}
+.skill{font:inherit;color:inherit;text-align:left;cursor:pointer;padding:12px 14px}
+.sk-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sk-top b{font-size:14.5px}
+.stars{display:flex;gap:4px}
+.st{width:15px;height:15px;background:var(--line);clip-path:polygon(50% 0,62% 36%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,38% 36%);transition:background .3s,transform .3s}
+.st.on{background:linear-gradient(135deg,var(--a),var(--c))}
+.skill:hover .st.on{transform:scale(1.2) rotate(8deg)}
+.skill small{display:block;font-size:13px;color:var(--mut);max-height:0;opacity:0;overflow:hidden;transition:max-height .3s,opacity .3s,margin .3s}
+.skill.open small{max-height:90px;opacity:1;margin-top:8px}
 /* flow */
 .flow{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;position:relative;overflow:hidden}
 .flow h3{margin:0 0 2px;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:var(--mut)}
@@ -235,7 +247,6 @@ footer h2{justify-content:center}
       <h3 data-es="Límites">Limits</h3>
       <ul>
         <li data-es="No soy desarrollador de Angular ni de .NET">I am not an Angular or .NET developer</li>
-        <li data-es="React a nivel intermedio, para aplicaciones web. No es mi especialidad principal.">React at an intermediate level, for web apps. Not my main specialty.</li>
         <li data-es="Mi código principal es Python y SQL, orientado a automatización y datos">My main code is Python and SQL, aimed at automation and data</li>
       </ul>
     </div>
@@ -345,9 +356,18 @@ footer h2{justify-content:center}
 </section>
 
 <section>
-  <h2 data-es="Herramientas">Tools</h2>
-  <div class="chips">
-    <span>Python</span><span>SQL</span><span data-es="React (intermedio)">React (intermediate)</span><span>n8n</span><span>Make</span><span>Claude</span><span>ChatGPT</span><span>Power BI</span><span>AWS</span><span>Docker</span><span>Git</span><span>Scrum</span><span>HubSpot</span><span>Jira</span><span>Trello</span><span>Asana</span><span>Miro</span>
+  <h2 data-es="Nivel por herramienta">Skill levels</h2>
+  <p class="note" style="margin:0 0 10px" data-es="Toca una fila para ver dónde lo he usado.">Tap a row to see where I have used it.</p>
+  <div class="grid skills">
+    <button class="card skill" type="button"><span class="sk-top"><b>n8n · Make</b><span class="stars" aria-label="4 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i></span></span><small data-es="Automaticé el pipeline comercial en Sommos con n8n. Flujo de calificación de leads en mis demos de GitHub.">Automated the commercial pipeline at Sommos with n8n. Lead-scoring workflow in my GitHub demos.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>AI / LLMs (Claude, ChatGPT)</b><span class="stars" aria-label="4 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i></span></span><small data-es="Uso diario para análisis, redacción y flujos. AI for Business (Lund), Claude 101 (Anthropic Academy).">Daily use for analysis, drafting and workflows. AI for Business (Lund), Claude 101 (Anthropic Academy).</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>Python</b><span class="stars" aria-label="3 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i><i class="st"></i></span></span><small data-es="Análisis, scripts y APIs de demostración (FastAPI) con pruebas.">Analysis, scripts and demo APIs (FastAPI) with tests.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>SQL · Data warehouse</b><span class="stars" aria-label="4 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i></span></span><small data-es="Data warehouses desde cero en Farmacorp y El Deber, integrando ERP, POS y CRM.">Built data warehouses from scratch at Farmacorp and El Deber, integrating ERP, POS and CRM.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>Power BI</b><span class="stars" aria-label="4 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i></span></span><small data-es="Dashboards ejecutivos, KPIs y OKRs para la alta dirección.">Executive dashboards, KPIs and OKRs for senior leadership.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>Scrum · Product Owner</b><span class="stars" aria-label="4 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i></span></span><small data-es="Product Owner del dominio de datos en Sommos. Certificado en Scrum Fundamentals.">Product Owner of the data domain at Sommos. Scrum Fundamentals certified.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>AWS · Docker</b><span class="stars" aria-label="3 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i><i class="st"></i></span></span><small data-es="Infraestructura AWS para una app internacional. Docker en mis proyectos demo.">AWS infrastructure for an international app. Docker in my demo projects.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>React</b><span class="stars" aria-label="3 of 5"><i class="st on"></i><i class="st on"></i><i class="st on"></i><i class="st"></i><i class="st"></i></span></span><small data-es="Aplicaciones web a nivel intermedio. No es mi especialidad principal.">Web apps at an intermediate level. Not my main specialty.</small></button>
+    <button class="card skill" type="button"><span class="sk-top"><b>Angular · .NET</b><span class="stars" aria-label="0 of 5"><i class="st"></i><i class="st"></i><i class="st"></i><i class="st"></i><i class="st"></i></span></span><small data-es="No es mi stack. No soy desarrollador de Angular ni de .NET.">Not my stack. I am not an Angular or .NET developer.</small></button>
   </div>
 </section>
 
@@ -423,6 +443,7 @@ footer h2{justify-content:center}
     var f=t.getAttribute('data-f');
     jobs.forEach(function(j){j.hidden=!(f==='all'||j.getAttribute('data-t').indexOf(f)>-1)});
   }});
+  [].slice.call(document.querySelectorAll('.skill')).forEach(function(s){s.addEventListener('click',function(){s.classList.toggle('open')})});
   // spotlight
   [].slice.call(document.querySelectorAll('.card')).forEach(function(c){
     c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
