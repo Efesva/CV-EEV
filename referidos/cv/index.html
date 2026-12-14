@@ -44,7 +44,7 @@ h1{font-size:clamp(30px,8vw,48px);line-height:1.05;margin:12px 0 8px;letter-spac
 .btn.mail{background:#fff;color:#17424a}
 .btn.li{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
 .btn svg{width:18px;height:18px;fill:currentColor}
-.figure-box{background:#e6eef7;border-radius:28px;padding:12px 12px 4px;position:relative;justify-self:center;width:min(300px,78vw);margin-top:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.figure-box{position:relative;justify-self:center;width:min(300px,78vw);margin-top:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .bubble{position:absolute;left:50%;top:-4px;transform:translate(-50%,-100%);background:#fff;color:#17424a;font-size:14px;font-weight:600;padding:9px 14px;border-radius:14px;width:max-content;max-width:260px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:opacity .2s}
 .bubble::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#fff}
 .hint{font-size:11.5px;text-align:center;color:#b6d3d8;margin:0 0 4px}
@@ -130,12 +130,12 @@ footer{text-align:center;color:var(--mut);font-size:12.5px;margin-top:28px}
 /* ANIMACIONES MUÑECO */
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-24deg)}75%{transform:rotate(12deg)}}
+@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-28deg)}75%{transform:rotate(14deg)}}
 .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
 #fig{animation:bob 3.2s ease-in-out infinite}
 #fig.hi #arm-r{animation:wave .55s 3}
 #fig.hi{animation:none}
-#arm-r{transform-box:view-box;transform-origin:216px 266px}
+#arm-r{transform-box:view-box;transform-origin:226px 262px}
 @media (prefers-reduced-motion:reduce){.eye,#fig,#fig.hi #arm-r{animation:none}}
 
 /* IMPRESIÓN / PDF: todo desplegado */
@@ -203,56 +203,55 @@ footer{text-align:center;color:var(--mut);font-size:12.5px;margin-top:28px}
 
     <div class="figure-box" id="figbox" role="button" tabindex="0" aria-label="Toca al avatar para saludar">
       <div class="bubble" id="bubble">Hola, soy Efrain</div>
-      <svg id="fig" viewBox="0 -22 300 442" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración low-poly de Efrain: pelo oscuro ondulado, barba corta, polera negra, pantalón gris y zapatillas negras">
-        <ellipse cx="150" cy="406" rx="92" ry="9" fill="#9fb2c8" opacity=".55"/>
-        <!-- piernas -->
-        <polygon points="112,330 130,330 127,392 108,392" fill="#7b828a" /><polygon points="130,330 148,330 146,392 127,392" fill="#8d949c" />
-        <polygon points="152,330 170,330 172,392 154,392" fill="#8d949c" /><polygon points="170,330 188,330 192,392 172,392" fill="#9ea5ac" />
-        <polygon points="102,388 148,388 150,406 98,406" fill="#151515" /><polygon points="124,388 148,388 150,406 124,406" fill="#262626" />
-        <polygon points="152,388 198,388 202,406 154,406" fill="#151515" /><polygon points="176,388 198,388 202,406 176,406" fill="#262626" />
+      <svg id="fig" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de Efrain: pelo oscuro ondulado, barba corta, polera negra, pantalón gris y zapatillas negras">
+        <ellipse cx="150" cy="408" rx="86" ry="9" fill="#000" opacity=".22"/>
+        <!-- piernas y zapatos -->
+        <rect x="112" y="334" width="30" height="58" rx="9" fill="#8b929a"/>
+        <rect x="158" y="334" width="30" height="58" rx="9" fill="#8b929a"/>
+        <path d="M104 390h42v12a4 4 0 0 1-4 4h-36a4 4 0 0 1-4-4Z" fill="#141414"/>
+        <path d="M154 390h42v12a4 4 0 0 1-4 4h-36a4 4 0 0 1-4-4Z" fill="#141414" transform="translate(4 0)"/>
         <!-- brazo izquierdo -->
-        <polygon points="84,262 66,272 58,336 80,340 90,300" fill="#1c1c1c" /><polygon points="66,272 58,336 70,338" fill="#161616" />
-        <polygon points="56,334 80,340 72,358 54,352" fill="#d49d78" />
+        <path d="M86 268c-18 8-24 36-20 58" stroke="#141414" stroke-width="22" stroke-linecap="round" fill="none"/>
+        <circle cx="66" cy="332" r="11" fill="#d9a583"/>
         <!-- torso -->
-        <polygon points="84,262 150,252 150,340 72,340" fill="#232323" /><polygon points="150,252 216,262 228,340 150,340" fill="#2e2e2e" />
-        <polygon points="72,340 150,340 150,350 74,350" fill="#161616" /><polygon points="150,340 228,340 226,350 150,350" fill="#1f1f1f" />
-        <!-- cuello -->
-        <polygon points="134,236 166,236 168,260 132,260" fill="#bf8764" /><polygon points="128,254 172,254 150,280" fill="#d49d78" />
-        <!-- brazo derecho saluda -->
+        <path d="M90 258h120c10 0 16 6 16 16v66c0 8-6 14-14 14H88c-8 0-14-6-14-14v-66c0-10 6-16 16-16Z" fill="#161616"/>
+        <path d="M128 258q22 20 44 0" fill="#d9a583" stroke="#161616" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M100 318l16-16 16 16-16 16Z" fill="none" stroke="#7c7c7c" stroke-width="2.500" opacity=".8"/>
+        <!-- brazo derecho (saluda) -->
         <g id="arm-r">
-          <polygon points="208,262 232,264 260,234 242,218" fill="#2a2a2a" /><polygon points="208,262 242,218 232,264" fill="#1c1c1c" />
-          <polygon points="238,196 266,206 264,234 242,228" fill="#e3b08c" /><polygon points="238,196 242,228 252,214" fill="#d49d78" />
+          <path d="M214 266c20 4 32 -14 38 -38" stroke="#141414" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <circle cx="254" cy="220" r="11" fill="#d9a583"/>
         </g>
-        <g id="head" transform="translate(150 232) scale(1.2) rotate(-3) translate(-150 -232)">
+        <!-- cuello -->
+        <rect x="132" y="236" width="36" height="28" rx="10" fill="#c99573"/>
         <!-- orejas -->
-        <polygon points="86,122 96,118 98,158 88,162" fill="#bf8764" /><polygon points="214,122 204,118 202,158 212,162" fill="#bf8764" />
-        <!-- cara -->
-        <polygon points="150,140 88,130 100,92" fill="#d49d78" /><polygon points="150,140 100,92 150,78" fill="#e3b08c" /><polygon points="150,140 150,78 200,92" fill="#e3b08c" /><polygon points="150,140 200,92 212,130" fill="#d49d78" />
-        <polygon points="150,140 212,130 204,178" fill="#bf8764" /><polygon points="150,140 204,178 180,214" fill="#d49d78" /><polygon points="150,140 180,214 150,226" fill="#d49d78" /><polygon points="150,140 150,226 120,214" fill="#d49d78" /><polygon points="150,140 120,214 96,178" fill="#d49d78" /><polygon points="150,140 96,178 88,130" fill="#bf8764" />
+        <ellipse cx="62" cy="152" rx="11" ry="17" fill="#d09a78"/>
+        <ellipse cx="238" cy="152" rx="11" ry="17" fill="#d09a78"/>
+        <!-- cabeza -->
+        <path d="M150 52c-52 0-86 34-86 82 0 40 8 62 28 82 16 16 36 22 58 22s42-6 58-22c20-20 28-42 28-82 0-48-34-82-86-82Z" fill="#e0ad8b"/>
         <!-- barba -->
-        <polygon points="90,148 102,150 108,176 126,184 150,178 174,184 192,176 198,150 210,148 206,178 182,216 150,228 118,216 94,178" fill="#5b4336" />
-        <polygon points="90,148 102,150 108,176 94,178" fill="#4a362b" /><polygon points="210,148 198,150 192,176 206,178" fill="#6c5143" />
-        <polygon points="150,228 182,216 150,196" fill="#6c5143" /><polygon points="150,228 118,216 150,196" fill="#4f3a2d" /><polygon points="126,184 150,178 150,196" fill="#4f3a2d" /><polygon points="150,178 174,184 150,196" fill="#664c3e" />
-        <polygon points="134,192 166,192 163,208 150,213 137,208" fill="#d49d78" />
-        <!-- nariz -->
-        <polygon points="141,158 159,158 150,174" fill="#bf8764" /><polygon points="141,158 150,174 144,170" fill="#a8744f" />
-        <!-- ojos -->
-        <g id="eyes-n"><g class="eye"><polygon points="106,136 116,129 128,131 134,141 126,149 114,149" fill="#1b1410" /><polygon points="114,149 126,149 134,141 122,143" fill="#1b1410" /><polygon points="116,134 124,134 126,142 118,144" fill="#1b1410" /><polygon points="118,133 126,134 120,139" fill="#fff" /></g><g class="eye"><polygon points="194,136 184,129 172,131 166,141 174,149 186,149" fill="#1b1410" /><polygon points="186,149 174,149 166,141 178,143" fill="#1b1410" /><polygon points="184,134 176,134 174,142 182,144" fill="#1b1410" /><polygon points="182,133 174,134 180,139" fill="#fff" /></g></g>
-        <g id="eyes-h" display="none" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"><path d="M104 146l12-15l14 15"/><path d="M170 146l14-15l12 15"/></g>
-        <g id="eyes-w" display="none"><g><polygon points="106,136 116,129 128,131 134,141 126,149 114,149" fill="#1b1410" /><polygon points="114,149 126,149 134,141 122,143" fill="#1b1410" /><polygon points="116,134 124,134 126,142 118,144" fill="#1b1410" /><polygon points="118,133 126,134 120,139" fill="#fff" /></g><path d="M170 146l14-15l12 15" fill="none" stroke="#1b1410" stroke-width="5"/></g>
-        <g id="brows"><polygon points="98,120 134,112 136,120 100,128" fill="#2a1d17"/><polygon points="202,120 166,112 164,120 200,128" fill="#2a1d17"/></g>
-        <!-- pelo -->
-        <polygon points="150,70 84,132 80,96" fill="#2a1d17" /><polygon points="150,70 80,96 96,62" fill="#3a2a22" /><polygon points="150,70 96,62 130,46" fill="#1f1511" /><polygon points="150,70 130,46 160,40" fill="#33241d" /><polygon points="150,70 160,40 196,52" fill="#2a1d17" /><polygon points="150,70 196,52 220,80" fill="#3a2a22" /><polygon points="150,70 220,80 220,126" fill="#1f1511" /><polygon points="150,70 220,126 204,106" fill="#33241d" /><polygon points="150,70 204,106 176,92" fill="#2a1d17" /><polygon points="150,70 176,92 150,98" fill="#3a2a22" /><polygon points="150,70 150,98 120,92" fill="#1f1511" /><polygon points="150,70 120,92 100,110" fill="#33241d" />
-        <polygon points="146,42 164,28 184,46" fill="#3a2a22" /><polygon points="114,52 130,34 152,46" fill="#2a1d17" /><polygon points="188,50 206,40 216,68" fill="#33241d" />
-        <!-- boca -->
+        <path d="M70 148C70 206 104 242 150 242S230 206 230 148L214 150C214 176 204 186 186 190Q150 178 114 190C96 186 86 176 86 150Z" fill="#5a4236"/>
+        <ellipse cx="150" cy="208" rx="24" ry="10" fill="#e0ad8b"/>
         <g id="mouth">
-          <g id="m-smile"><path d="M137 199L150 207L163 199" fill="none" stroke="#b9756a" stroke-width="4.500" stroke-linejoin="miter"/></g>
-          <g id="m-big" display="none"><polygon points="134,196 166,196 160,210 150,214 140,210" fill="#7a2f35" /><polygon points="137,196 163,196 161,202 139,202" fill="#fff" /></g>
-          <g id="m-smirk" display="none"><path d="M138 205L152 207L166 198" fill="none" stroke="#b9756a" stroke-width="4.500" stroke-linejoin="miter"/></g>
-          <g id="m-o" display="none"><polygon points="144,200 156,200 158,208 150,214 142,208" fill="#7a2f35" /></g>
+          <g id="m-smile"><path d="M136 206q14 8 28 0q-14 -4 -28 0Z" fill="#b9756a"/></g>
+          <g id="m-big" display="none"><path d="M134 202h32q-2 14 -16 14t-16 -14Z" fill="#7a2f35"/><path d="M137 202h26v4h-26Z" fill="#fff"/></g>
+          <g id="m-smirk" display="none"><path d="M138 209q14 2 26 -6" fill="none" stroke="#b9756a" stroke-width="4" stroke-linecap="round"/></g>
+          <g id="m-o" display="none"><ellipse cx="150" cy="208" rx="5.500" ry="6.500" fill="#7a2f35"/></g>
         </g>
-      </g>
-      </svg>
+        <!-- nariz -->
+        <path d="M144 172q6 9 12 0" fill="none" stroke="#b8805f" stroke-width="3" stroke-linecap="round"/>
+        <!-- pelo -->
+        <path d="M62 142C52 96 76 56 118 46L182 44C226 50 246 84 238 142C232 122 226 108 214 100C188 108 150 102 118 86C108 102 92 114 76 120C70 126 66 134 62 142Z" fill="#2a1d17"/>
+        <circle cx="108" cy="52" r="17" fill="#2a1d17"/><circle cx="138" cy="42" r="19" fill="#2a1d17"/><circle cx="170" cy="44" r="18" fill="#2a1d17"/><circle cx="198" cy="56" r="15" fill="#2a1d17"/>
+        <!-- cejas -->
+        <path id="brows" d="M96 118q16-8 32 0M172 118q16-8 32 0" fill="none" stroke="#2a1d17" stroke-width="5" stroke-linecap="round"/>
+        <!-- ojos -->
+        <g id="eyes-n"><ellipse class="eye" cx="112" cy="140" rx="7.500" ry="9" fill="#1b1410"/>
+        <ellipse class="eye" cx="188" cy="140" rx="7.500" ry="9" fill="#1b1410"/>
+        <circle cx="114.500" cy="136.500" r="2.500" fill="#fff"/><circle cx="190.500" cy="136.500" r="2.500" fill="#fff"/></g>
+        <g id="eyes-h" display="none" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"><path d="M101 144q11-15 22 0"/><path d="M177 144q11-15 22 0"/></g>
+        <g id="eyes-w" display="none"><ellipse cx="112" cy="140" rx="7.500" ry="9" fill="#1b1410"/><circle cx="114.500" cy="136.500" r="2.500" fill="#fff"/><path d="M177 144q11-15 22 0" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/></g>
+        </svg>
     </div>
   </div>
   <p class="hint" id="hint">Toca al avatar, tiene 5 mensajes</p>
